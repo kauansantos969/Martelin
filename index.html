@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zoando Amigos</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #ff9a9e, #fad0c4);
+    text-align: center;
+    padding: 50px;
+  }
+
+  h1 {
+    color: #fff;
+    margin-bottom: 40px;
+  }
+
+  button {
+    padding: 15px 30px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: #fff;
+    color: #ff6f91;
+    transition: transform 0.2s, background-color 0.2s;
+  }
+
+  button:hover {
+    transform: scale(1.1);
+    background-color: #ffe3e8;
+  }
+
+  #foto {
+    margin-top: 30px;
+    display: none;
+    max-width: 300px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  }
+</style>
+</head>
+<body>
+
+<h1>Teste seus amigos!</h1>
+<button id="botao">Clique Aqui</button>
+<br>
+<img id="foto" src="foto.jpg" alt="Surpresa!">
+
+<script>
+  const botao = document.getElementById('botao');
+  const foto = document.getElementById('foto');
+
+  botao.addEventListener('click', () => {
+    foto.style.display = 'block';
+  });
+</script>
+
+</body>
+</html>
